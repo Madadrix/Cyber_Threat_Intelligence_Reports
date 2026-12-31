@@ -8,6 +8,10 @@ Produire des rapports CTI défensifs, sourcés et révisables qui décrivent les
 
 Le dépôt public ne doit recevoir que des contenus **TLP:CLEAR**. Les informations à diffusion restreinte doivent rester dans un canal privé approprié.
 
+## Consulter le MVP
+
+L’[index des rapports](reports/README.md) présente le premier livrable : une synthèse sourcée sur [APT28 et le ciblage d’entités françaises entre 2021 et 2024](reports/2026/apt28-france-2021-2024.md). Ce rapport pilote est complet mais reste en `in_review` jusqu’à une relecture humaine indépendante.
+
 ## Démarrage rapide
 
 1. Proposer une campagne au moyen du modèle d’issue GitHub.

@@ -137,8 +137,8 @@ def validate_report(path, text):
     if report_id and path.stem != report_id:
         errors.append("Filename must match report_id.")
 
-    if metadata.get("status") == "published" and PLACEHOLDER_PATTERN.search(body):
-        errors.append("Published reports must not contain placeholders.")
+    if metadata.get("status") in {"in_review", "published"} and PLACEHOLDER_PATTERN.search(body):
+        errors.append("Reports in review or published must not contain placeholders.")
 
     return [f"{path}: {error}" for error in errors]
 

@@ -98,6 +98,11 @@ class ReportValidationTests(unittest.TestCase):
         self.assertTrue(any("placeholders" in error for error in published_errors))
         self.assertFalse(any("placeholders" in error for error in draft_errors))
 
+    def test_in_review_report_rejects_placeholders(self):
+        text = valid_report(status="in_review").replace("Résumé documenté.", "TODO")
+        errors = validator.validate_report(Path("campaign-france.md"), text)
+        self.assertTrue(any("in review or published" in error for error in errors))
+
     def test_non_clear_tlp_is_rejected(self):
         text = valid_report().replace('tlp: "TLP:CLEAR"', 'tlp: "TLP:GREEN"')
         errors = validator.validate_report(Path("campaign-france.md"), text)

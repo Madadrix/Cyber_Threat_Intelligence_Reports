@@ -8,6 +8,13 @@ Faire de ce dépôt une référence francophone, défensive et vérifiable sur l
 
 Le dépôt contient initialement un README unique. Le présent socle ajoute les processus, les modèles et les contrôles nécessaires à un premier rapport pilote, sans introduire de base de données ni de service externe.
 
+## Avancement du MVP
+
+- Socle documentaire, modèles et validation automatisée : réalisés.
+- Index consultable des rapports : disponible dans `reports/README.md`.
+- Rapport pilote APT28 contre des entités françaises : rédigé et sourcé, en `in_review`.
+- Prochaine étape : relecture humaine indépendante, corrections éventuelles puis passage à `published`.
+
 ## Principes directeurs
 
 - Privilégier les sources primaires et publiques.
